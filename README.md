@@ -1,5 +1,6 @@
 # High-Performance Market Data Parser
 
+
 A C++20 file parser for NASDAQ TotalView-ITCH 5.0 and NSE FO snapshots. Built for full-tape replay: `mmap` / `pread`, packed structs, and an order-id map with no heap traffic on the add/delete path.
 
 ![C++](https://img.shields.io/badge/C++-20-blue.svg?style=flat&logo=c%2B%2B) ![License](https://img.shields.io/badge/License-MIT-green.svg) [![CI](https://github.com/PIYUSH-KUMAR1809/market-data-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/PIYUSH-KUMAR1809/market-data-parser/actions/workflows/ci.yml)
